@@ -3,7 +3,7 @@
 ## Executive Summary
 
 This analysis interrogates a Portuguese banking institution's direct marketing campaign data to surface actionable intelligence on term deposit conversion drivers. Leveraging structured SQL queries across 30 customer records, this project replicates the analytical framework deployed by financial services strategy teams to optimize customer acquisition, segment risk, and maximize campaign ROI.
-
+data set : https://www.kaggle.com/datasets/janiobachmann/bank-marketing-dataset?resource=download
 ---
 
 ## Business Objectives
@@ -215,7 +215,7 @@ Based on the SQL analysis, three high-priority recommendations emerge for the in
 
 Developed as part of a data analytics portfolio targeting financial services and banking analyst roles. The analytical framework mirrors the approach used by strategy and business intelligence teams at tier-1 financial institutions — translating raw campaign data into decision-ready insights for senior stakeholders.
 
-**Author:** [Your Name]
-**LinkedIn:** [Your LinkedIn URL]
+**Author:** Himani Garg
+**LinkedIn:** (https://www.linkedin.com/in/himani-garg-0a94571b2/)
 **Tools:** MySQL 8.0, DB Fiddle, GitHub
 **Dataset:** [Bank Marketing Dataset — Kaggle](https://www.kaggle.com/datasets/janiobachmann/bank-marketing-dataset)
